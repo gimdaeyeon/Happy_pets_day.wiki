@@ -6,7 +6,7 @@ Interceptor를 사용하여 관리자페이지나 마이페이지, 게시글 작
 ### 구현 코드
 
 <details>
-<summary>InterceptorConfig.java<a href="https://github.com/gimdaeyeon/happy-pets-day/blob/main/src/main/java/com/example/happypetsday/config/InterceptorConfig.java"> 코드로 이동</a></summary>
+<summary>InterceptorConfig.java<a href="https://github.com/gimdaeyeon/happy_pets_day/blob/main/src/main/java/com/example/happypetsday/config/InterceptorConfig.java"> 코드로 이동</a></summary>
 
 ```java
 
@@ -47,7 +47,7 @@ public class InterceptorConfig implements WebMvcConfigurer {
 
 
 <details>
-<summary>AdminInterceptor.java<a href="https://github.com/gimdaeyeon/happy-pets-day/blob/main/src/main/java/com/example/happypetsday/interceptor/AdminInterceptor.java"> 코드로 이동</a></summary>
+<summary>AdminInterceptor.java<a href="https://github.com/gimdaeyeon/happy_pets_day/blob/main/src/main/java/com/example/happypetsday/interceptor/AdminInterceptor.java"> 코드로 이동</a></summary>
 
 ```java
 
@@ -83,7 +83,7 @@ public class AdminInterceptor implements HandlerInterceptor {
 </details>
 
 <details>
-<summary>LoginInterceptor.java<a href="https://github.com/gimdaeyeon/happy-pets-day/blob/main/src/main/java/com/example/happypetsday/interceptor/LoginInterceptor.java"> 코드로 이동</a></summary>
+<summary>LoginInterceptor.java<a href="https://github.com/gimdaeyeon/happy_pets_day/blob/main/src/main/java/com/example/happypetsday/interceptor/LoginInterceptor.java"> 코드로 이동</a></summary>
 
 ```java
 
