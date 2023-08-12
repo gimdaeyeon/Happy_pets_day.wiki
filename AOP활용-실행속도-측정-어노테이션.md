@@ -2,9 +2,6 @@
 
 ## 📌구현내용
 
-
-
-
 <details>
 <summary>LoggingPointCut.java<a href="https://github.com/gimdaeyeon/happy_pets_day/blob/main/src/main/java/com/example/happypetsday/aspect/annotation/LoggingPointCut.java"> 코드로 이동</a></summary>
 
@@ -72,7 +69,7 @@ public class LoggingAspect {
 
 </details>
 
-![AOP](https://file.notion.so/f/s/f7ee2367-dfc9-47ec-bfb0-40d5eb2419d9/Untitled.png?id=1b60e89e-5048-4883-b74a-a4cb1a399fa4&table=block&spaceId=922ca3ea-469b-45a5-acae-07669690df71&expirationTimestamp=1691452800000&signature=H_s0KKlBDm6-xjNBWi3_4okutF7M5aQfWHr1YgpPJcA&downloadName=Untitled.png)
+![AOP](https://postfiles.pstatic.net/MjAyMzA4MTJfMjQz/MDAxNjkxODUyMzQ3OTA1.RBHF83xRhNoiNDW-4mrCvy7M7DxVrP5UShhnoxedUhsg.alPjBfuggcRipOF8SKZ2fRhvhdyjTxguDGLum7bLwocg.PNG.rlaeodus1306/Untitled_(3).png?type=w580)
 
 ---
 
